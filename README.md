@@ -59,9 +59,6 @@ Open a notebook in [src/](src/) and run its cells from top to bottom. Each noteb
 | [pr_comment_annotations.ipynb](src/pr_comment_annotations.ipynb) | Reads the saved Gemini answers and writes only the `ai_label` column for all 3,970 sampled units |
 | [episodes_labels.ipynb](src/episodes_labels.ipynb) | Builds episode IDs and links. It needs a file that is missing from this package. |
 
-**The episode notebook cannot run with the files provided.** It needs `annotation/episode_units.json` to tell it which comments belong to each episode. GitHub does not store those groups. You can read the 80 labelled episodes directly in [episodes_labels.csv](episodes_labels.csv).
-
-For notebooks that use GitHub, enter your GitHub token when asked or set `GITHUB_TOKEN` before starting Jupyter. The notebooks may pause when GitHub limits requests. Comments can change over time, so a new download may give different results.
 
 ## Data source
 
